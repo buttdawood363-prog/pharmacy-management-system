@@ -1,0 +1,92 @@
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #ecfdf5 0%, #e0f2fe 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+    background: #ffffff;
+    width: 380px;
+    max-width: 100%;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+    text-align: center;
+}
+
+.auth-brand {
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f172a;
+    text-decoration: none;
+}
+
+.auth-brand span {
+    color: #10b981;
+}
+
+.login-container h1 {
+    color: #333;
+    margin: 10px 0 20px;
+}
+
+.login-container form {
+    text-align: left;
+}
+
+.login-container label {
+    font-weight: bold;
+    color: #555;
+}
+
+.login-container input,
+.login-container select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 11px;
+    background-color: #10b981;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.login-container button:hover {
+    background-color: #059669;
+}
+
+.login-container .auth-switch {
+    margin-top: 16px;
+    background-color: #64748b;
+}
+
+.login-container .auth-switch:hover {
+    background-color: #475569;
+}
+
+.auth-back {
+    display: inline-block;
+    margin-top: 16px;
+    color: #64748b;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.auth-back:hover {
+    color: #10b981;
+}

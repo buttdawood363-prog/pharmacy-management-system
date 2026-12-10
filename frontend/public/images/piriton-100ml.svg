@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#ede9fe"/>
+<circle cx="340" cy="50" r="70" fill="#7c3aed" opacity="0.12"/>
+<circle cx="50" cy="270" r="90" fill="#7c3aed" opacity="0.12"/>
+<g transform="rotate(-4 200 160)">
+<rect x="172" y="36" width="56" height="30" rx="6" fill="#7c3aed"/>
+<rect x="180" y="64" width="40" height="26" fill="#e2e8f0"/>
+<path d="M150 104 Q150 90 180 90 L220 90 Q250 90 250 104 L250 250 Q250 264 236 264 L164 264 Q150 264 150 250 Z" fill="#f8fafc" stroke="#7c3aed" stroke-width="3"/>
+<path d="M153 170 L247 170 L247 250 Q247 261 236 261 L164 261 Q153 261 153 250 Z" fill="#a78bfa" opacity="0.75"/>
+<rect x="160" y="112" width="80" height="62" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="160" y="112" width="80" height="20" rx="8" fill="#7c3aed"/>
+<rect x="160" y="124" width="80" height="8" fill="#7c3aed"/>
+<text x="200" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fff">Piriton</text>
+<text x="200" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">100ml</text>
+</g>
+<g transform="rotate(8 320 230)">
+<path d="M290 190 L350 190 L342 250 Q341 258 333 258 L307 258 Q299 258 298 250 Z" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M294 220 L346 220 L342 250 Q341 258 333 258 L307 258 Q299 258 298 250 Z" fill="#a78bfa" opacity="0.75"/>
+</g>
+</svg>
